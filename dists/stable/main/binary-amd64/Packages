@@ -1,15 +1,15 @@
 Package: ambersight
-Version: 0.13.8
+Version: 0.13.10
 Architecture: amd64
 Maintainer: HuskerMinion <28571744+HuskerMinion@users.noreply.github.com>
-Installed-Size: 68092
+Installed-Size: 68044
 Depends: ffmpeg, curl, passwd, libc6 (>= 2.39), libstdc++6 (>= 13), libgcc-s1
 Suggests: intel-media-va-driver, libmfx-gen1.2, intel-opencl-icd
-Filename: pool/main/ambersight_0.13.8_amd64.deb
-Size: 20960708
-MD5sum: 329c829b338c21ed5a21c7684d60c074
-SHA1: d407fcb0a09d0e26c497654f7e9e544c7f69cd9d
-SHA256: 16c3fdd2d8e56a885874b56298e5e691741dd373c66c558b49af91efb8530db5
+Filename: pool/main/ambersight_0.13.10_amd64.deb
+Size: 20958532
+MD5sum: 333d4f5e479f1f2384923d937dac84be
+SHA1: 045cb51d3d1827c08d490c6e6ae0347e2a15c47c
+SHA256: 55a9833bdda42ceb3828132920fd644e9a82e9561c7262ae9ed6003c17288c27
 Section: video
 Priority: optional
 Homepage: https://github.com/HuskerMinion/AmberSight
