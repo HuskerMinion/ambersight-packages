@@ -20,17 +20,17 @@ Description: self-hosted camera recorder (NVR) used from a web browser
  are in /etc/ambersight/config.toml, recordings in /var/lib/ambersight.
 
 Package: ambersight
-Version: 0.13.9
+Version: 0.13.11
 Architecture: arm64
 Maintainer: HuskerMinion <28571744+HuskerMinion@users.noreply.github.com>
-Installed-Size: 63800
+Installed-Size: 64132
 Depends: ffmpeg, curl, passwd, libc6 (>= 2.39), libstdc++6 (>= 13), libgcc-s1
 Suggests: intel-media-va-driver, libmfx-gen1.2
-Filename: pool/main/ambersight_0.13.9_arm64.deb
-Size: 19837428
-MD5sum: efe85c70171f2c5e32360d1156b02b2e
-SHA1: 0039ebc62de5290bc5cd1faeb18f14619a733d01
-SHA256: 56748c71b0438028c2b3c0197c51961b2962a38d876244b9f5105fad2f7db9ea
+Filename: pool/main/ambersight_0.13.11_arm64.deb
+Size: 19889684
+MD5sum: 14947c813ebf1738586bf8efd405cd29
+SHA1: a5e538ad38fc4fac93a050c3c02ec1e19fea29e7
+SHA256: a708c110207c86185c49408f0552fed57154fe5ca26ecb19bbf0896accb40b4f
 Section: video
 Priority: optional
 Homepage: https://github.com/HuskerMinion/AmberSight
