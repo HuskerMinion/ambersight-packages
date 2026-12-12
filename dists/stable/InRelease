@@ -5,19 +5,19 @@ Origin: AmberSight
 Label: AmberSight
 Suite: stable
 Codename: stable
-Date: Thu, 10 Dec 2026 11:59:50 UTC
+Date: Sat, 12 Dec 2026 14:45:47 UTC
 Architectures: amd64 arm64
 Components: main
 Description: AmberSight package repository
 SHA256:
- c6502be4175bf3d286714495fcced5fb8ba387ec62c4f40e914200f6dec91b29 1952 main/binary-amd64/Packages
- dbcda2217c23933c1ba50e51c6c7f8e852c4e9bb87b4d81641be42b4cd6818ac 1916 main/binary-arm64/Packages
- a9fe0afca3ae6828290ab5df19879c95a07563b74c574f1a910df90a361be51e 775 main/binary-amd64/Packages.gz
- a14b0e0bff00da2ad7cba9dac6d3e6827b2e4c1dddbb6427b7b082bd214a7271 769 main/binary-arm64/Packages.gz
+ 86ae2898aadd1497c15c0d945c99c628d0c7e60dd9e531c6c8154604c8efa3e5 1952 main/binary-amd64/Packages
+ 728ae26055e069cb60f40d25315342e3d8a260fc5c951c913ac0fb8e4ec0bdd6 1916 main/binary-arm64/Packages
+ 274fd5ce75dca235ea684a7a56c86f04710134b5182d1051237557cfb2f796aa 780 main/binary-amd64/Packages.gz
+ 5fb3ed1ee0a44f6b1f2d458c00f40528e8a658e2a90fde9a868db6cfec0ed8d5 769 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRUMwxlvs0rv497Ev3fXotFG2vsdgUCaxqUNgAKCRDfXotFG2vs
-diOeAPwJ0TOX7tMnJp5MAjkKhwSW5H4wqW6YN1/CKLRfblAJIgEAvQSIZlOCGrMe
-oN4jT0XOfNO40u/STk+QMQslN9+aXA4=
-=osyh
+iHUEARYKAB0WIQRUMwxlvs0rv497Ev3fXotFG2vsdgUCax1eGwAKCRDfXotFG2vs
+dn2zAP9Rre4etpdlcdaWmNpVEnvyujfpeqE9JPUTius4WsMSmQD+Pj2PTeOOZ5zS
+z7pCCyERL3tib4jn9ZTffoPnP8kMiwQ=
+=R3wD
 -----END PGP SIGNATURE-----
