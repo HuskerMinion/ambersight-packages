@@ -1,25 +1,4 @@
 Package: ambersight
-Version: 0.13.18
-Architecture: amd64
-Maintainer: HuskerMinion <28571744+HuskerMinion@users.noreply.github.com>
-Installed-Size: 68568
-Depends: ffmpeg, curl, passwd, libc6 (>= 2.39), libstdc++6 (>= 13), libgcc-s1
-Suggests: intel-media-va-driver, libmfx-gen1.2, intel-opencl-icd
-Filename: pool/main/ambersight_0.13.18_amd64.deb
-Size: 21048376
-MD5sum: a1b6a1c8c80889ee0ac9a79343220f19
-SHA1: d5dc2b0a2179e8ffcbf38056c926ebd9bf9a72c9
-SHA256: 193558dfed461762410c026dd434876a0b9c3dffb4c58ae1478bc3913860ded4
-Section: video
-Priority: optional
-Homepage: https://github.com/HuskerMinion/AmberSight
-Description: self-hosted camera recorder (NVR) used from a web browser
- AmberSight records IP cameras (RTSP, ONVIF, HTTP), USB cameras and capture
- cards, detects motion and objects (built-in AI) and is used from a web
- browser on port 8090. It runs as the system service "ambersight"; settings
- are in /etc/ambersight/config.toml, recordings in /var/lib/ambersight.
-
-Package: ambersight
 Version: 0.13.19
 Architecture: amd64
 Maintainer: HuskerMinion <28571744+HuskerMinion@users.noreply.github.com>
@@ -31,6 +10,27 @@ Size: 21188948
 MD5sum: 6c738fb02ec221419eccf8b7f2d1f50d
 SHA1: bdb61df92976971af46713390881a2f9fed991e8
 SHA256: 6dcea0e1dedaad9db169bd9f365233fa6df89b77758aa48ac5bf85d2e378682b
+Section: video
+Priority: optional
+Homepage: https://github.com/HuskerMinion/AmberSight
+Description: self-hosted camera recorder (NVR) used from a web browser
+ AmberSight records IP cameras (RTSP, ONVIF, HTTP), USB cameras and capture
+ cards, detects motion and objects (built-in AI) and is used from a web
+ browser on port 8090. It runs as the system service "ambersight"; settings
+ are in /etc/ambersight/config.toml, recordings in /var/lib/ambersight.
+
+Package: ambersight
+Version: 0.13.20
+Architecture: amd64
+Maintainer: HuskerMinion <28571744+HuskerMinion@users.noreply.github.com>
+Installed-Size: 69252
+Depends: ffmpeg, curl, passwd, libc6 (>= 2.39), libstdc++6 (>= 13), libgcc-s1
+Suggests: intel-media-va-driver, libmfx-gen1.2, intel-opencl-icd
+Filename: pool/main/ambersight_0.13.20_amd64.deb
+Size: 21173780
+MD5sum: a47714596184ffadfce557e40888e257
+SHA1: 741bcbdb9d9cef09964aa13e7e1924ceb5604ce5
+SHA256: 0aa096c648232e8c75dc6a73d1b87f1720889553a77ec8f7d8d9cdd061945fd3
 Section: video
 Priority: optional
 Homepage: https://github.com/HuskerMinion/AmberSight
