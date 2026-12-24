@@ -1,25 +1,4 @@
 Package: ambersight
-Version: 0.13.20
-Architecture: arm64
-Maintainer: HuskerMinion <28571744+HuskerMinion@users.noreply.github.com>
-Installed-Size: 64324
-Depends: ffmpeg, curl, passwd, libc6 (>= 2.39), libstdc++6 (>= 13), libgcc-s1
-Suggests: intel-media-va-driver, libmfx-gen1.2
-Filename: pool/main/ambersight_0.13.20_arm64.deb
-Size: 19959940
-MD5sum: 861eb514401235861f9c750b0ab2e289
-SHA1: 4f56d8221b3f117132f0b03f01c6b64e078d70fe
-SHA256: c8d64add6e90e5ec6d266f96aedae752f353e9aa5b5af5ab25d410c9691e6cb3
-Section: video
-Priority: optional
-Homepage: https://github.com/HuskerMinion/AmberSight
-Description: self-hosted camera recorder (NVR) used from a web browser
- AmberSight records IP cameras (RTSP, ONVIF, HTTP), USB cameras and capture
- cards, detects motion and objects (built-in AI) and is used from a web
- browser on port 8090. It runs as the system service "ambersight"; settings
- are in /etc/ambersight/config.toml, recordings in /var/lib/ambersight.
-
-Package: ambersight
 Version: 0.13.21
 Architecture: arm64
 Maintainer: HuskerMinion <28571744+HuskerMinion@users.noreply.github.com>
@@ -31,6 +10,27 @@ Size: 19978324
 MD5sum: 4649ec29e0addc12e3dbca6b7396baa7
 SHA1: 282540bff32bdbcee5b6a54c856376153a541aa2
 SHA256: 7ec1a721c446f064c0966ff0b680ddabcad3cf6e3dda28b356295803d6ae1ab7
+Section: video
+Priority: optional
+Homepage: https://github.com/HuskerMinion/AmberSight
+Description: self-hosted camera recorder (NVR) used from a web browser
+ AmberSight records IP cameras (RTSP, ONVIF, HTTP), USB cameras and capture
+ cards, detects motion and objects (built-in AI) and is used from a web
+ browser on port 8090. It runs as the system service "ambersight"; settings
+ are in /etc/ambersight/config.toml, recordings in /var/lib/ambersight.
+
+Package: ambersight
+Version: 0.13.22
+Architecture: arm64
+Maintainer: HuskerMinion <28571744+HuskerMinion@users.noreply.github.com>
+Installed-Size: 64132
+Depends: ffmpeg, curl, passwd, libc6 (>= 2.39), libstdc++6 (>= 13), libgcc-s1
+Suggests: intel-media-va-driver, libmfx-gen1.2
+Filename: pool/main/ambersight_0.13.22_arm64.deb
+Size: 19927452
+MD5sum: 5c5e35f6af5ec0cd4658560eb4aa9e7b
+SHA1: 2a38163c4af941b64a0a546c0c78ea5c6a16ab6e
+SHA256: 39f8aff19b51789aeef5f4e5b9e4acb0a9db0b007f276f5370f26815b77b9248
 Section: video
 Priority: optional
 Homepage: https://github.com/HuskerMinion/AmberSight
